@@ -30,13 +30,13 @@
     "make-fetch-happen": "^16.0.1",
     "node-gyp": "^13.0.0",
     "sqlite3": "^6.0.1",
-    "tar": "^7.5.22"
+    "tar": "^8.1.8"
   },
   "pnpm": {
     "overrides": {
       "@tootallnate/once": "^3.0.1",
       "sqlite3": "^6.0.1",
-      "tar": "^7.5.13"
+      "tar": "^8.1.8"
     },
     "onlyBuiltDependencies": [
       "better-sqlite3",
